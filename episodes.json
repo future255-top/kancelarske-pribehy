@@ -1,4 +1,14 @@
 {
   "schemaVersion": 1,
-  "episodes": []
+  "episodes": [
+    {
+      "id": "001",
+      "title": "Ôsma najvyššia priorita",
+      "date": "2026-12-07",
+      "status": "planned",
+      "genre": "sat",
+      "description": "Keď je všetko urgentné, čo vlastne znamená priorita? Tri strany korporátnej absurdity.",
+      "legacy": true
+    }
+  ]
 }
