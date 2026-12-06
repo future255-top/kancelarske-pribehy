@@ -1,5 +1,19 @@
 [
   {
+    "id": "000",
+    "title": "Vitajte v Kancelárskych príbehoch!",
+    "date": "2026-12-06",
+    "status": "published",
+    "genre": "sat",
+    "description": "Päť kolegov, jeden tím a každodenná dávka kancelárskej satiry. Zoznámte sa s postavami série.",
+    "pages": [
+      "episodes/000/1.jpg",
+      "episodes/000/2.jpg",
+      "episodes/000/3.jpg"
+    ],
+    "pdf": "episodes/000/comic.pdf"
+  },
+  {
     "id": "001",
     "title": "Ôsma najvyššia priorita",
     "date": "2026-12-07",
