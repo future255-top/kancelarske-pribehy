@@ -1,0 +1,62 @@
+name: Verify public comic
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'episodes.json'
+      - 'episodes/**'
+      - '.github/workflows/verify-public-comic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public reader and published assets
+        env:
+          PUBLIC_BASE: https://future255-top.github.io/kancelarske-pribehy/
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, pathlib, time, urllib.parse, urllib.request
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          root = pathlib.Path('.')
+          base = os.environ['PUBLIC_BASE']
+          today = datetime.now(ZoneInfo('Europe/Bratislava')).date().isoformat()
+          manifest = (root / 'episodes.json').read_bytes()
+          issues = [e for e in json.loads(manifest) if e['status'] == 'published' and e['date'] <= today]
+          def fetch(path, nonce):
+              url = urllib.parse.urljoin(base, path)
+              url += ('&' if '?' in url else '?') + 'verify=' + str(nonce)
+              req = urllib.request.Request(url, headers={'User-Agent':'Comic-Publisher-Verification', 'Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req, timeout=20) as res:
+                  if res.status != 200: raise RuntimeError(f'{path}: HTTP {res.status}')
+                  return res.read()
+          for attempt in range(24):
+              try:
+                  nonce = time.time_ns()
+                  if fetch('episodes.json', nonce) != manifest:
+                      raise RuntimeError('Public episode manifest not yet deployed')
+                  for e in issues:
+                      if b'episodes.json' not in fetch('?episode=' + urllib.parse.quote(e['id']), nonce):
+                          raise RuntimeError('Reader missing for ' + e['id'])
+                      total = 0
+                      for path in [*e['pages'], e['pdf']]:
+                          expected = (root / path).read_bytes()
+                          actual = fetch(path, nonce)
+                          if hashlib.sha256(actual).digest() != hashlib.sha256(expected).digest():
+                              raise RuntimeError('Public bytes mismatch: ' + path)
+                          total += len(actual)
+                          print(f'OK {path}: {len(actual)} bytes')
+                      if total > 5000000: raise RuntimeError('Episode exceeds 5 MB: ' + e['id'])
+                      print(f"VERIFIED episode {e['id']} – {total} bytes")
+                  print('PUBLIC_VERIFICATION_SUCCESS')
+                  break
+              except Exception as exc:
+                  print(f'Attempt {attempt+1}: {exc}', flush=True)
+                  if attempt == 23: raise
+                  time.sleep(10)
+          PY
