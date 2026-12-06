@@ -26,5 +26,75 @@
       "3.jpg"
     ],
     "pdf": "comic.pdf"
+  },
+  {
+    "id": "002",
+    "title": "Porada, ktorá mohla byť e-mail",
+    "date": "2026-12-08",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Ďalšia dávka kancelárskej satiry.",
+    "pages": [
+      "episodes/002/1.jpg",
+      "episodes/002/2.jpg",
+      "episodes/002/3.jpg"
+    ],
+    "pdf": "episodes/002/comic.pdf"
+  },
+  {
+    "id": "003",
+    "title": "Deadline z ničoho",
+    "date": "2026-12-09",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Ďalšia dávka kancelárskej satiry.",
+    "pages": [
+      "episodes/003/1.jpg",
+      "episodes/003/2.jpg",
+      "episodes/003/3.jpg"
+    ],
+    "pdf": "episodes/003/comic.pdf"
+  },
+  {
+    "id": "004",
+    "title": "Report pre report",
+    "date": "2026-12-10",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Ďalšia dávka kancelárskej satiry.",
+    "pages": [
+      "episodes/004/1.jpg",
+      "episodes/004/2.jpg",
+      "episodes/004/3.jpg"
+    ],
+    "pdf": "episodes/004/comic.pdf"
+  },
+  {
+    "id": "005",
+    "title": "Zmena zadania",
+    "date": "2026-12-11",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Ďalšia dávka kancelárskej satiry.",
+    "pages": [
+      "episodes/005/1.jpg",
+      "episodes/005/2.jpg",
+      "episodes/005/3.jpg"
+    ],
+    "pdf": "episodes/005/comic.pdf"
+  },
+  {
+    "id": "006",
+    "title": "Brainstorming bez nápadu",
+    "date": "2026-12-12",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Ďalšia dávka kancelárskej satiry.",
+    "pages": [
+      "episodes/006/1.jpg",
+      "episodes/006/2.jpg",
+      "episodes/006/3.jpg"
+    ],
+    "pdf": "episodes/006/comic.pdf"
   }
 ]
