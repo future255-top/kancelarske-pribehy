@@ -12,19 +12,5 @@
       "3.jpg"
     ],
     "pdf": "comic.pdf"
-  },
-  {
-    "id": "test-001",
-    "title": "TEST – automatické publikovanie",
-    "date": "2026-12-06",
-    "status": "draft",
-    "genre": "sat",
-    "description": "Technická skúška publikovania s kópiou pilotných strán. Nejde o novú epizódu.",
-    "pages": [
-      "episodes/test-001/1.jpg",
-      "episodes/test-001/2.jpg",
-      "episodes/test-001/3.jpg"
-    ],
-    "pdf": "episodes/test-001/comic.pdf"
   }
 ]
