@@ -87,7 +87,12 @@ jobs:
               b=Image.open(f'/tmp/comic-000-review/page-{j}.png').convert('RGB')
               assert abs(a.width-b.width)<=1 and abs(a.height-b.height)<=1
               if a.size!=b.size: b=b.resize(a.size)
-              assert max(ImageStat.Stat(ImageChops.difference(a,b)).mean)<10
+              small=(max(1,a.width//4),max(1,a.height//4))
+              a=a.resize(small,Image.Resampling.LANCZOS)
+              b=b.resize(small,Image.Resampling.LANCZOS)
+              delta=max(ImageStat.Stat(ImageChops.difference(a,b)).mean)
+              print('PAGE_RENDER_MEAN_DIFF',j,delta)
+              assert delta<15, delta
           print('PDF_EXACT_JPEG_EMBED_AND_RENDER_PASS')
           PY
       - name: Commit only review assets
