@@ -1,0 +1,76 @@
+name: Proofread episode 000 (review branch)
+on:
+  push:
+    branches: [proofread-episode-000]
+    paths: ['.github/workflows/proofread-000.yml']
+permissions:
+  contents: write
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Typeset corrections without changing illustrations
+        run: |
+          python -m pip install --quiet Pillow
+          python - <<'PY'
+          from PIL import Image, ImageDraw, ImageFont
+          from pathlib import Path
+          import os
+          root=Path('episodes/000')
+          fonts=[Path('/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf'),Path('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'),Path('/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf')]
+          fontpath=next(p for p in fonts if p.exists())
+          def erase(im,box):
+              ImageDraw.Draw(im).rectangle(box,fill='white')
+          def line(im, text, center, top, maxwidth, height=19, size=19):
+              # Render a condensed, antialiased glyph strip and fit to the existing bubble.
+              font=ImageFont.truetype(str(fontpath),size*4)
+              bbox=font.getbbox(text)
+              mask=Image.new('L',(bbox[2]-bbox[0]+8,bbox[3]-bbox[1]+8),0)
+              ImageDraw.Draw(mask).text((4-bbox[0],4-bbox[1]),text,font=font,fill=255)
+              mask=mask.crop(mask.getbbox())
+              hh=min(height,round(mask.height/4))
+              ww=min(maxwidth,round(mask.width/mask.height*hh*.91))
+              mask=mask.resize((max(1,ww),max(1,hh)),Image.Resampling.LANCZOS)
+              im.paste((15,15,15),(round(center-ww/2),top),mask)
+          im1=Image.open(root/'1.jpg').convert('RGB')
+          assert im1.size==(517,1036)
+          erase(im1,(368,262,490,366))
+          for j,t in enumerate(['A ešte viac','drobností,','ktoré tvoria','náš pracovný','deň.']):
+              line(im1,t,429,264+j*20,117,18,19)
+          im2=Image.open(root/'2.jpg').convert('RGB')
+          assert im2.size==(527,1036)
+          erase(im2,(112,77,239,124))
+          line(im2,'Ďalší termín',177,79,119,19)
+          line(im2,'na včera?',177,102,105,19)
+          erase(im2,(88,568,331,591))
+          line(im2,'prešľapoch, úspechoch…',211,570,226,19)
+          im3=Image.open(root/'3.jpg').convert('RGB')
+          assert im3.size==(517,1036)
+          # Remove only the eight existing dialogue lines, preserving the balloon outline.
+          old=[(368,174,445,195),(358,198,457,219),(327,221,486,242),(355,245,457,266),(363,269,448,290),(330,292,480,313),(329,316,480,337),(364,340,443,361)]
+          for box in old: erase(im3,box)
+          new=['Bude to','zábavné, občas','trochu prehnané,','no vždy','inšpirované','skutočným','kancelárskym','životom!']
+          widths=[94,137,166,135,143,145,145,102]
+          for j,(t,w) in enumerate(zip(new,widths)):
+              line(im3,t,406,175+j*23,w,19,19)
+          pages=[im1,im2,im3]
+          for j,im in enumerate(pages,1):
+              im.save(root/f'{j}.jpg',quality=96,subsampling=0,optimize=True)
+          # PDF uses the exact newly encoded JPEG pages, in their original order.
+          pdf_pages=[Image.open(root/f'{j}.jpg').convert('RGB') for j in range(1,4)]
+          pdf_pages[0].save(root/'comic.pdf',save_all=True,append_images=pdf_pages[1:],resolution=144,quality=95)
+          files=[root/f'{j}.jpg' for j in range(1,4)]+[root/'comic.pdf']
+          total=sum(p.stat().st_size for p in files)
+          assert total<=5_000_000, total
+          for p in files: print(p,p.stat().st_size)
+          print('REVIEW_ASSETS_READY',total)
+          PY
+      - name: Commit only review assets
+        run: |
+          git config user.name "comic-proofreader[bot]"
+          git config user.email "comic-proofreader[bot]@users.noreply.github.com"
+          git add episodes/000/1.jpg episodes/000/2.jpg episodes/000/3.jpg episodes/000/comic.pdf
+          git commit -m "Proofread episode 000 images and matching PDF for visual review"
+          git push origin HEAD:proofread-episode-000
