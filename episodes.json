@@ -1,0 +1,16 @@
+[
+  {
+    "id": "001",
+    "title": "Ôsma najvyššia priorita",
+    "date": "2026-12-07",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Keď je všetko urgentné, čo vlastne znamená priorita? Tri strany korporátnej absurdity.",
+    "pages": [
+      "episodes/001/1.jpg",
+      "episodes/001/2.jpg",
+      "episodes/001/3.jpg"
+    ],
+    "pdf": "episodes/001/comic.pdf"
+  }
+]
