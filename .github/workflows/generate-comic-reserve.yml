@@ -1,0 +1,44 @@
+name: Generate comic reserve
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode to render (all = 9 paid image calls)"
+        required: true
+        type: choice
+        default: "007"
+        options:
+          - "007"
+          - "008"
+          - "009"
+          - "all"
+permissions:
+  contents: write
+concurrency:
+  group: comic-reserve-generator
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests Pillow img2pdf pikepdf
+      - name: Generate and package candidate pages
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EPISODE: ${{ inputs.episode }}
+        run: python scripts/generate_comic_reserve.py "$EPISODE"
+      - name: Save candidates without publishing
+        run: |
+          git config user.name "comic-production[bot]"
+          git config user.email "comic-production[bot]@users.noreply.github.com"
+          git add production-render/
+          git diff --cached --quiet && exit 0
+          git commit -m "Stage generated comic candidates for visual review"
+          git push origin HEAD:main
