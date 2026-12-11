@@ -1,0 +1,146 @@
+[
+  {
+    "id": "007",
+    "date": "2026-12-15",
+    "status": "PASS",
+    "review_date": "2026-12-11",
+    "page_count": 2,
+    "total_bytes": 2933131,
+    "checks": {
+      "slovak_text_and_reading_order": "PASS",
+      "visual_review": "PASS",
+      "pdf_page_count": "PASS",
+      "pdf_embedded_jpg_bytes": "PASS",
+      "size_limit": "PASS"
+    },
+    "pages": [
+      {
+        "path": "episodes/007/1.jpg",
+        "result": "PASS"
+      },
+      {
+        "path": "episodes/007/2.jpg",
+        "result": "PASS"
+      }
+    ],
+    "files": [
+      {
+        "path": "episodes/007/1.jpg",
+        "sha": "ac52d2616a224a10e1a48b5b7d24faf2f486d238"
+      },
+      {
+        "path": "episodes/007/2.jpg",
+        "sha": "0495bac0ea0ec70d35bac4cc8c9b89ff09c1be72"
+      },
+      {
+        "path": "episodes/007/comic.pdf",
+        "sha": "fb104ce4f8c1ad7ee9b7e08dd79a14df45819999"
+      }
+    ],
+    "notes": "Dialógy a dej nadväzujú; titulok sa opakuje iba ako masthead, nie ako dejová rekapitulácia."
+  },
+  {
+    "id": "008",
+    "date": "2026-12-16",
+    "status": "PASS",
+    "review_date": "2026-12-11",
+    "page_count": 3,
+    "total_bytes": 4256826,
+    "checks": {
+      "slovak_text_and_reading_order": "PASS",
+      "visual_review": "PASS",
+      "pdf_page_count": "PASS",
+      "pdf_embedded_jpg_bytes": "PASS",
+      "size_limit": "PASS"
+    },
+    "pages": [
+      {
+        "path": "episodes/008/1.jpg",
+        "result": "PASS"
+      },
+      {
+        "path": "episodes/008/2.jpg",
+        "result": "PASS"
+      },
+      {
+        "path": "episodes/008/3.jpg",
+        "result": "PASS"
+      }
+    ],
+    "files": [
+      {
+        "path": "episodes/008/1.jpg",
+        "sha": "3c3ea50b28127ada69872e2b500835a6b5618543"
+      },
+      {
+        "path": "episodes/008/2.jpg",
+        "sha": "8d188da5ca530d1373a167293a3434420be80cb4"
+      },
+      {
+        "path": "episodes/008/3.jpg",
+        "sha": "a1820bd68661561abfa112503454f8d8941b17c0"
+      },
+      {
+        "path": "episodes/008/comic.pdf",
+        "sha": "6d0759bbf3fba48a84d51cba8efd3f2adf09162f"
+      }
+    ],
+    "notes": "Redakčná interpretácia: stratégička s okuliarmi vystupuje na strane 1; skeptička bez okuliarov prirodzene preberá reakcie na stranách 2–3. Nejde o zmenu okuliarov tej istej osoby. Odchýlka od storyboardu, dej ostáva zrozumiteľný."
+  },
+  {
+    "id": "009",
+    "date": "2026-12-17",
+    "status": "PASS",
+    "review_date": "2026-12-11",
+    "page_count": 4,
+    "total_bytes": 4952631,
+    "checks": {
+      "slovak_text_and_reading_order": "PASS",
+      "visual_review": "PASS",
+      "pdf_page_count": "PASS",
+      "pdf_embedded_jpg_bytes": "PASS",
+      "size_limit": "PASS"
+    },
+    "pages": [
+      {
+        "path": "episodes/009/1.jpg",
+        "result": "PASS"
+      },
+      {
+        "path": "episodes/009/2.jpg",
+        "result": "PASS"
+      },
+      {
+        "path": "episodes/009/3.jpg",
+        "result": "PASS"
+      },
+      {
+        "path": "episodes/009/4.jpg",
+        "result": "PASS"
+      }
+    ],
+    "files": [
+      {
+        "path": "episodes/009/1.jpg",
+        "sha": "a551bc204669172616d0198e9c04c81b5e5fcda1"
+      },
+      {
+        "path": "episodes/009/2.jpg",
+        "sha": "38e4c287b9493bc73540d86d0f19dd65f18ee401"
+      },
+      {
+        "path": "episodes/009/3.jpg",
+        "sha": "98e12ede88c984e1be57f93375759dc74bf8eee0"
+      },
+      {
+        "path": "episodes/009/4.jpg",
+        "sha": "5bc50066c3e9ec9c13c10ada0147b247124e2073"
+      },
+      {
+        "path": "episodes/009/comic.pdf",
+        "sha": "d0b8e521c6a6b76236885fa2f0ae43b68f0e541d"
+      }
+    ],
+    "notes": "Skeptička predkladá návrh aj na strane 2; v tabuľke sú fiktívne ilustračné záznamy, nie skutočné firemné údaje. Drobné odchýlky od storyboardu."
+  }
+]

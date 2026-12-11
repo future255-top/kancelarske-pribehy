@@ -1,11 +1,11 @@
-# Autorská zásoba – nezobrazené v čitateľskom rozhraní
+# Produkčná zásoba
 
-Stav k 11.12.2026: tri kompletné scenáre s panelovou réžiou, **nie hotové obrazové epizódy**. Repozitár je verejný, preto sa sem nesmú ukladať súkromné údaje.
+Stav 11.12.2026: 007–009 majú všetky originálne JPG a zhodné PDF uložené v episodes/NNN/ a záznam draft v episodes.json. Redakčný audit a SHA sú v production-queue/QA_007-009.json. Vydávať iba v pracovné dni podľa registra. Repozitár je verejný, draft znamená skrytie z čitateľského rozhrania, nie súkromné uloženie.
 
-| ID | Plánovaný dátum | Strany | Stav |
+| ID | Dátum | Strany | Stav |
 |---|---|---:|---|
-| 007 | 2026-12-15 | 2 | storyboard_ready / art_pending |
-| 008 | 2026-12-16 | 3 | storyboard_ready / art_pending |
-| 009 | 2026-12-17 | 4 | storyboard_ready / art_pending |
+| 007 | 2026-12-15 | 2 | draft / art_and_pdf_ready |
+| 008 | 2026-12-16 | 3 | draft / art_and_pdf_ready |
+| 009 | 2026-12-17 | 4 | draft / art_and_pdf_ready |
 
-Všetky scenáre vychádzajú z vizuálne skontrolovaných originálov 001 (1.jpg, 2.jpg, 3.jpg). Pri kreslení ich znova načítaj ako obrazové referencie. Nepublikovať ani neposielať, kým neexistujú všetky finálne strany a PDF a neprešli kontrolou. Nezverejňovať scenáre v čitateľskom rozhraní. Pokyny v COMIC_PUBLISHER.md sú nadradené.
+Obrazový generátor ChatGPT, bez API. Pri zmene súborov opakuj korektúru a kontrolu PDF. Scenáre sú historické podklady, finálne obrazové spracovanie má prednosť pri redakčne schválených drobných odchýlkach.

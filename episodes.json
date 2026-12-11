@@ -96,5 +96,47 @@
       "episodes/006/3.jpg"
     ],
     "pdf": "episodes/006/comic.pdf"
+  },
+  {
+    "id": "007",
+    "title": "Projekt ticho",
+    "date": "2026-12-15",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Aj chvíľka pokoja sa môže zmeniť na kancelársky projekt.",
+    "pages": [
+      "episodes/007/1.jpg",
+      "episodes/007/2.jpg"
+    ],
+    "pdf": "episodes/007/comic.pdf"
+  },
+  {
+    "id": "008",
+    "title": "Ušetrených desať minút",
+    "date": "2026-12-16",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Automatizácia šetrí čas. Aspoň teoreticky.",
+    "pages": [
+      "episodes/008/1.jpg",
+      "episodes/008/2.jpg",
+      "episodes/008/3.jpg"
+    ],
+    "pdf": "episodes/008/comic.pdf"
+  },
+  {
+    "id": "009",
+    "title": "Malá vec",
+    "date": "2026-12-17",
+    "status": "draft",
+    "genre": "sat",
+    "description": "Malé gesto spustí nečakanú kancelársku iniciatívu.",
+    "pages": [
+      "episodes/009/1.jpg",
+      "episodes/009/2.jpg",
+      "episodes/009/3.jpg",
+      "episodes/009/4.jpg"
+    ],
+    "pdf": "episodes/009/comic.pdf"
   }
 ]
