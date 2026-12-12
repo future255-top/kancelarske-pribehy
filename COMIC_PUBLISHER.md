@@ -38,3 +38,9 @@ Pred zverejnením vizuálne prečítaj všetky finálne strany a každý nápis.
 
 ## Kalendár vydávania (11.12.2026)
 Vydávaj a distribuuj výhradne pondelok až piatok podľa Europe/Bratislava. Cez víkend môžeš pripravovať zásobu, ale nič nepublikuj ani neposielaj. Nevydané budúce diely zaraď chronologicky na pracovné dni; už publikované dátumy nemeň. Produkčný plán: 006 → 14.12., 007 → 15.12., 008 → 16.12., 009 → 17.12.2026. Epizóda 004 ostáva samostatným nevydaným historickým draftom; nedobiehaj automaticky. Príjemcov udržiavaj výhradne v súkromných plánovačoch.
+
+
+## Anonymita, špeciály a e-mailové odkazy (12.12.2026)
+- Zachovaj výlučne päť existujúcich postáv z obrazového kánonu 001 a ich pôvodný štýl humoru. Nepoužívaj skutočné mená, priezviská, identifikátory ani nové ľudské postavy. Šéfka zostáva pôvodnou šéfkou. Upgrade grafiky webu nemení kresbu, obsadenie ani charakter satiry.
+- Všetky pravidelné e-maily (primárne aj záložné) odkazujú výhradne na https://future255-top.github.io/kancelarske-pribehy/ bez parametrov, fragmentov alebo odkazu priamo na čítačku. Povinné overenie konkrétneho dielu pred distribúciou zostáva zachované.
+- Výslovne vyžiadaný sobotný špeciál 12.12.2026 je jednorazovou výnimkou z pracovného kalendára, výlučne webové vydanie bez akéhokoľvek e-mailu (vrátane zálohy a neskoršieho dobiehania). Použi samostatné ID mimo číselného radu, nenaruš plán 006–009. Vianočná výzdoba webu môže jemne animovať svetlá s podporou prefers-reduced-motion. Publikuj až po kontrole pôvodných postáv a kompletnej jazykovej a vizuálnej bráne.
