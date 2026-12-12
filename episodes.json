@@ -138,5 +138,21 @@
       "episodes/009/4.jpg"
     ],
     "pdf": "episodes/009/comic.pdf"
+  },
+  {
+    "id": "S20261212",
+    "title": "Dobrovoľne povinné",
+    "date": "2026-12-12",
+    "status": "published",
+    "genre": "sat",
+    "special": true,
+    "distribution": "web-only",
+    "description": "Jedna sobotná správa, sladké, slané a nečakaný zvrat. Vianočný špeciál.",
+    "pages": [
+      "episodes/S20261212/1.jpg",
+      "episodes/S20261212/2.jpg",
+      "episodes/S20261212/3.jpg"
+    ],
+    "pdf": "episodes/S20261212/comic.pdf"
   }
 ]

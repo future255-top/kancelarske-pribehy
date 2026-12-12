@@ -1,0 +1,53 @@
+{
+  "id": "S20261212",
+  "date": "2026-12-12",
+  "review_date": "2026-12-12",
+  "status": "PASS",
+  "page_count": 3,
+  "total_bytes": 4693533,
+  "checks": {
+    "slovak_text_and_reading_order": "PASS",
+    "visual_review": "PASS",
+    "pdf_page_count": "PASS",
+    "pdf_embedded_jpg_bytes": "PASS",
+    "size_limit": "PASS",
+    "anonymity": "PASS"
+  },
+  "pages": [
+    {
+      "path": "episodes/S20261212/1.jpg",
+      "result": "PASS"
+    },
+    {
+      "path": "episodes/S20261212/2.jpg",
+      "result": "PASS"
+    },
+    {
+      "path": "episodes/S20261212/3.jpg",
+      "result": "PASS"
+    }
+  ],
+  "files": [
+    {
+      "path": "episodes/S20261212/1.jpg",
+      "sha": "c6a86a73b00447a8db9bff3b64dcca246b9ba53d",
+      "bytes": 843339
+    },
+    {
+      "path": "episodes/S20261212/2.jpg",
+      "sha": "9c5884c89dd709b9a1692cbede381bf3658aaabf",
+      "bytes": 662702
+    },
+    {
+      "path": "episodes/S20261212/3.jpg",
+      "sha": "04be1fc4212b78e1484a2ff6636343d6ded11bb3",
+      "bytes": 826065
+    },
+    {
+      "path": "episodes/S20261212/comic.pdf",
+      "sha": "b71f55e1f187510f51c223620028abb5d348fb26",
+      "bytes": 2361427
+    }
+  ],
+  "notes": "Vystupujú štyri z piatich pôvodných rolí; stratégička v tomto diele nevystupuje. Šéfka na strane 2 pripravuje plán B. Zachované vizuálne črty, anonymita a nadväznosť. Web-only, bez e-mailu. Verejné overenie po nasadení."
+}
