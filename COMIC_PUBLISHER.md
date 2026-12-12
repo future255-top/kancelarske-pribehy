@@ -44,3 +44,7 @@ Vydávaj a distribuuj výhradne pondelok až piatok podľa Europe/Bratislava. Ce
 - Zachovaj výlučne päť existujúcich postáv z obrazového kánonu 001 a ich pôvodný štýl humoru. Nepoužívaj skutočné mená, priezviská, identifikátory ani nové ľudské postavy. Šéfka zostáva pôvodnou šéfkou. Upgrade grafiky webu nemení kresbu, obsadenie ani charakter satiry.
 - Všetky pravidelné e-maily (primárne aj záložné) odkazujú výhradne na https://future255-top.github.io/kancelarske-pribehy/ bez parametrov, fragmentov alebo odkazu priamo na čítačku. Povinné overenie konkrétneho dielu pred distribúciou zostáva zachované.
 - Výslovne vyžiadaný sobotný špeciál 12.12.2026 je jednorazovou výnimkou z pracovného kalendára, výlučne webové vydanie bez akéhokoľvek e-mailu (vrátane zálohy a neskoršieho dobiehania). Použi samostatné ID mimo číselného radu, nenaruš plán 006–009. Vianočná výzdoba webu môže jemne animovať svetlá s podporou prefers-reduced-motion. Publikuj až po kontrole pôvodných postáv a kompletnej jazykovej a vizuálnej bráne.
+
+
+## Nadradený kreatívny manuál (12.12.2026)
+Pred každou tvorbou alebo úpravou načítaj `COMIC_AGENT_INSTRUCTIONS.md` a dodrž jeho identitu série, anonymitu, obrazový kánon 001, dramaturgiu a pravidlá špeciálov. Tento súbor naďalej určuje technické QA a publikačné postupy. Sobotný webový chatový špeciál má samostatnú stránku a nevstupuje do pravidelného registra ani distribúcie.
