@@ -167,5 +167,22 @@
       "episodes/S20261212/3.jpg"
     ],
     "pdf": "episodes/S20261212/comic.pdf"
+  },
+  {
+    "id": "S20261218",
+    "title": "Uzávierka na 110 %",
+    "date": "2026-12-18",
+    "status": "published",
+    "genre": "sat",
+    "special": true,
+    "distribution": "web-only",
+    "specialLabel": "UZÁVIERKOVÝ WEB ŠPECIÁL",
+    "description": "Piatok, 18:00. Celý tím je pripravený na ročnú uzávierku – chýbajú už len dáta. A Juniorka je v plnom nasadení.",
+    "pages": [
+      "episodes/S20261218/1.jpg",
+      "episodes/S20261218/2.jpg",
+      "episodes/S20261218/3.jpg"
+    ],
+    "pdf": "episodes/S20261218/comic.pdf"
   }
 ]
