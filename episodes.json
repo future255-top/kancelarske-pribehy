@@ -140,6 +140,19 @@
     "pdf": "episodes/009/comic.pdf"
   },
   {
+    "id": "010",
+    "title": "Správna verzia",
+    "date": "2026-12-18",
+    "status": "draft",
+    "genre": "sat",
+    "description": "V kancelárii nie je finálna verzia nikdy celkom finálna.",
+    "pages": [
+      "episodes/010/1.jpg",
+      "episodes/010/2.jpg"
+    ],
+    "pdf": "episodes/010/comic.pdf"
+  },
+  {
     "id": "S20261212",
     "title": "Dobrovoľne povinné",
     "date": "2026-12-12",
